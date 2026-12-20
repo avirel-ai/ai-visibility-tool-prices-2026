@@ -9,7 +9,7 @@ Published entry prices of 17 AI visibility / GEO / AEO tools: software that trac
 
 - Every price was read on the vendor's own pricing page on 20 December 2026 (link in `source`).
 - `amount` is in the vendor's own currency, not converted. `billing` says whether the entry price assumes monthly or annual billing.
-- 16 of 17 publish a price; 1 (Profound) is sales-only.
+- 16 of 17 publish a price; 1 (Profound) does not publish one (`price_status`). Prices exclude tax unless stated; check `billing` (monthly vs annual) and `includes_note` (prompts, engines, brands) before comparing.
 - Cheapest published entry price: €29/month (OtterlyAI Lite). Highest entry plans: $295/month (AthenaHQ, Goodie).
 - Median entry price, by currency (no conversion): €80/month for the 5 tools priced in euros, $99/month for the 11 priced in US dollars.
 - What you get at entry level varies a lot (16 to 500 tracked prompts, 1 to 8+ AI engines), so compare the `includes_note` column, not just the price.
