@@ -20,3 +20,9 @@ CC BY 4.0. Please cite: *Avirel (2026), "AI Visibility Tool Prices 2026", https:
 Disclosure: compiled by Avirel, which sells an AI visibility check of its own. Avirel operates in this market and is not included in the list.
 
 DOI (first edition): 10.5281/zenodo.25455463
+
+## Related pages from Avirel
+- [Avirel AI Visibility Tracker: plans and prices](https://avirel.ai/ai-visibility/pricing)
+- [How AI visibility tracking works for local businesses](https://avirel.ai/get-discovered/ai-visibility)
+- [AI visibility for small businesses](https://avirel.ai/get-discovered/ai-visibility/small-businesses)
+- [Companion study: local SEO and Google Maps tool prices 2026](https://github.com/avirel-ai/local-seo-maps-tool-prices-2026)
